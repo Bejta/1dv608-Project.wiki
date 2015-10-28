@@ -180,9 +180,9 @@ Average rating should be positive number between 800 and 3000! "
 ![test20](https://cloud.githubusercontent.com/assets/8629282/10778341/5c829854-7d25-11e5-86e9-f2c4c30c15c5.png)
 ***
 
-##Test case 1.8: Calculate with any combination with one or more empty fields fails
+##Test case 2.3: Calculate with any combination with one or more empty fields fails
 
-Test 1.8 different combinations | Expected Result  | 
+Test 2.3 different combinations | Expected Result  | 
 ------------ | ---------------- | 
 |The Calculate button is clicked with any combination of one or more empty fields | Error message (or messages) is shown|
 |The Calculate button is clicked with any combination of one or more not valid inputs | Error message (or messages) is shown|
