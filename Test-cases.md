@@ -216,7 +216,7 @@ When user wants to calculate expected score
 
 ![test30](https://cloud.githubusercontent.com/assets/8629282/10778712/d6342dea-7d28-11e5-8249-37066939f2d0.png)
 ***
-##Test case 2.1: Calculate without any credentials fails
+##Test case 3.1: Calculate without any credentials fails
 
 ###Input:
  * Test case 1.1. Show expected calculator form
@@ -229,5 +229,29 @@ Average rating should be positive number between 800 and 3000! "
  * Still shows rating change calculator form
 
 ![test31](https://cloud.githubusercontent.com/assets/8629282/10778752/38c04c96-7d29-11e5-9d06-029bdce2dc8d.png)
+***
+
+##Test case 3.2: Calculate with any combination with one or many empty fields or incorrect inputs fails
+
+Test 3.2 different combinations | Expected Result  | 
+------------ | ---------------- | 
+|The Calculate button is clicked with any combination of one or more empty fields | Error message (or messages) is shown|
+|The Calculate button is clicked with any combination of one or more not valid inputs | Error message (or messages) is shown|
+
+***
+
+##Test case 3.3: Positive tests
+
+Test 3.3 Different combinations | Expected Result  | 
+------------ | ---------------- | 
+|The Calculate button is clicked with the same player rating and average rating, and valid number of games (for example 4) | Message is shown, and player expected score should be 2 (50%) as his rating is the same as average rating of his opponents|
+|The Calculate button is clicked with higher player rating then average rating with valid number of games | Message is shown with player expected score more then 50%, as his rating is higher then average rating of his opponents|
+|The Calculate button is clicked with lower player rating then average rating with valid number of games | Message is shown with player expected score less then 50%, as his rating is lower then average rating of his opponents|
+|The Calculate button is clicked with lower player rating (for exactly 400 points) then average rating, with valid number of games | Message is shown with player expected score less then 50%, as his rating is lower then average rating of his opponents|
+|The Calculate button is clicked with lower player rating (for more than 400 points) then average rating, with valid number of games | Message is shown with player expected score exactly the same as in previous case, as rating higher respective lower than 400 points from average rating is adjusted to exactly 400 points higher respective lower|
+
+*Picture example
+![test33](https://cloud.githubusercontent.com/assets/8629282/10778927/c976d560-7d2a-11e5-8ad0-d25cd670701b.png)
+
 
 
