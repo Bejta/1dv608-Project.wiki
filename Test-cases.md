@@ -81,3 +81,32 @@ Number of points should be positive half-integer or integer between 0 and number
 
 ![test5](https://cloud.githubusercontent.com/assets/8629282/10777844/e32bf72a-7d1f-11e5-94f0-b0a779dc78fc.png)
 
+***
+##Test case 1.6: Calculate with empty number of points should fail
+
+###Input:
+ * Test case 1.1. Show rating change calculator form
+ * Enter a valid credentials for three fields (average rating between 800 and 3000, number of games positive integer, player rating between 800 and 3000 )
+ * Leave "Number of points" empty
+ * Click "Calculate" button 
+
+###Output:
+ * Message: "Number of points should be positive half-integer or integer between 0 and number of games "
+ * Shows the rating change calculator form with the already filled credentials filled in.
+
+![test7](https://cloud.githubusercontent.com/assets/8629282/10777954/1f79aa8c-7d21-11e5-8216-b7cb10129951.png)
+
+***
+##Test case 1.7: Calculate with number of points higher than number of games should fail
+
+###Input:
+ * Test case 1.1. Show rating change calculator form
+ * Enter a valid credentials for all fields but number of points higher than number of games
+ * Click "Calculate" button 
+
+###Output:
+ * Message: "Number of points should be positive half-integer or integer between 0 and number of games "
+ * Shows the rating change calculator form with the already filled credentials filled in.
+
+![test6](https://cloud.githubusercontent.com/assets/8629282/10777917/ada3b4f2-7d20-11e5-9111-2bd44a6ba575.png)
+
