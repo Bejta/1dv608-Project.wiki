@@ -36,3 +36,16 @@ Average rating should be positive number between 800 and 3000!"
 ![test2](https://cloud.githubusercontent.com/assets/8629282/10777576/349d56ba-7d1d-11e5-9263-193d3af10483.png)
 
 ***
+##Test case 1.3: Calculate with empty average rating should fail
+
+###Input:
+ * Test case 1.1. Show rating change calculator form
+ * Enter a valid credentials for three fields (player rating between 800 and 3000, number of games positive number, number of points positive integer or half-integer lower then number of games)
+ * Leave "average rating" empty
+ * Click "Calculate" button 
+
+###Output:
+ * Message: "Average rating should be positive number between 800 and 3000! "
+ * Shows the rating change calculator form with the already filled credentials filled in.
+
+![test3](https://cloud.githubusercontent.com/assets/8629282/10777625/a1aa4a56-7d1d-11e5-881f-08c68025a0d2.png)
