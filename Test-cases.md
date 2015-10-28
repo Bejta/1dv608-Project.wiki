@@ -75,7 +75,8 @@ Average rating should be positive number between 800 and 3000!"
  * Click "Calculate" button 
 
 ###Output:
- * Message: "Player rating should be positive number between 800 and 3000! "
+ * Message: "Number of games should be positive number between 1 and 100! 
+Number of points should be positive half-integer or integer between 0 and number of games  "
  * Shows the rating change calculator form with the already filled credentials filled in.
 
 ![test5](https://cloud.githubusercontent.com/assets/8629282/10777844/e32bf72a-7d1f-11e5-94f0-b0a779dc78fc.png)
