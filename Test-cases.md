@@ -118,3 +118,20 @@ Test 1.8 different combinations | Expected Result  |
 |The Calculate button is clicked with any combination of two or more empty fields | Error message (or messages) is shown|
 |The Calculate button is clicked with any combination of two or more not valid inputs | Error message (or messages) is shown|
 
+***
+##Test case 1.9: Calculation succeeded
+
+###Input:
+ * Test case 1.1. Show rating change calculator form
+ * Enter a valid credentials for all fields (2333,2,2,2333)
+ * Select K-Factor 40
+ * Click "Calculate" button 
+
+###Output:
+ * Message: "Player with rating 2333 against 2 opponents that are rated 2333 in average won: 40 rating points. "
+ * Shows the rating change calculator form with the already filled credentials filled in.
+
+![test8](https://cloud.githubusercontent.com/assets/8629282/10778098/835b7994-7d22-11e5-9356-7826520810c1.png)
+
+***
+
