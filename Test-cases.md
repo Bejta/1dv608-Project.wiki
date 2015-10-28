@@ -119,7 +119,7 @@ Test 1.8 different combinations | Expected Result  |
 |The Calculate button is clicked with any combination of two or more not valid inputs | Error message (or messages) is shown|
 
 ***
-##Test case 1.9: Calculation succeeded
+##Test case 1.9: Calculation succeeded, rating positive
 
 ###Input:
  * Test case 1.1. Show rating change calculator form
@@ -134,4 +134,17 @@ Test 1.8 different combinations | Expected Result  |
 ![test8](https://cloud.githubusercontent.com/assets/8629282/10778098/835b7994-7d22-11e5-9356-7826520810c1.png)
 
 ***
+##Test case 1.10: Calculation succeeded, rating not changed
 
+###Input:
+ * Test case 1.1. Show rating change calculator form
+ * Enter a valid credentials for all fields (2333,2,1,2333)
+ * Enter "number of points" as a 50% of value of "number of games" (example: 9 and 4.5)
+ * Enter exact the same average rating and player rating
+ * Click "Calculate" button 
+
+###Output:
+ * Message: "Player performed exactly as expected and his Elo rating will not be changed "
+ * Shows the rating change calculator form with the already filled credentials filled in.
+
+![test9](https://cloud.githubusercontent.com/assets/8629282/10778235/37e9333c-7d24-11e5-8299-d745be603e27.png)
