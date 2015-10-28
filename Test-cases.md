@@ -110,3 +110,11 @@ Number of points should be positive half-integer or integer between 0 and number
 
 ![test6](https://cloud.githubusercontent.com/assets/8629282/10777917/ada3b4f2-7d20-11e5-9111-2bd44a6ba575.png)
 
+***
+### Test Case 1.8 – Test all combinations of empty fields and invalide inputs
+
+Test 1.8 different combinations | Expected Result  | 
+------------ | ---------------- | 
+|The Calculate button is clicked with any combination of two or more empty fields | Error message (or messages) is shown|
+|The Calculate button is clicked with any combination of two or more not valid inputs | Error message (or messages) is shown|
+
