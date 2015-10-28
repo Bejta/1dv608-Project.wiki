@@ -193,8 +193,13 @@ Test 2.3 different combinations | Expected Result  |
 
 Test 2.4 Different combinations | Expected Result  | 
 ------------ | ---------------- | 
-|The Calculate button is clicked with same number of wins and defeats, draws are valid (o to 99) | Player performance should be the same as average rating|
-|The Calculate button is clicked with any combination of one or more not valid inputs | Error message (or messages) is shown|
+|The Calculate button is clicked with same number of wins and defeats, draws are valid (o to 99) | Player performance should be the same as average rating of his opponents and his score should be 50% (5 out of 10 for example)|
+|The Calculate button is clicked with higher number of wins than defeats, other credentials are valid | Message is shown with player performance higher than average rating of his opponents|
+|The Calculate button is clicked with same lower number of wins than defeats, draws are valid (o to 99) | Player performance should be lower than average rating of his opponents and his score should be under 50% (5 out of 10 for example)|
+|The Calculate button is clicked with 0 wins, 0 draws and 1 defeat, other credentials are valid | Message is shown with player performance 400 points lower then average rating of his opponent(notice just one)|
+|The Calculate button is clicked with 1 win, 0 draws and 0 defeats, other credentials are valid | Message is shown with player performance 400 points higher then average rating of his opponent(notice just one)|
 
+* Example of shown message
+![test22](https://cloud.githubusercontent.com/assets/8629282/10778588/05103a7e-7d28-11e5-8a84-223d6db10971.png)
 
 
