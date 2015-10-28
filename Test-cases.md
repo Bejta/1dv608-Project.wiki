@@ -202,4 +202,32 @@ Test 2.4 Different combinations | Expected Result  |
 * Example of shown message
 ![test22](https://cloud.githubusercontent.com/assets/8629282/10778588/05103a7e-7d28-11e5-8a84-223d6db10971.png)
 
+***
+##Test case 3.0, Show expected score calculator form
+When user wants to calculate expected score
+
+###Input:
+ * Test Case 1.0 Navigate to site.
+ * Press "expected score calculator"
+ 
+###Output:
+ * A form for calculation of expected score is shown
+ * A link with text "Go to start page" is shown.
+
+![test30](https://cloud.githubusercontent.com/assets/8629282/10778712/d6342dea-7d28-11e5-8249-37066939f2d0.png)
+***
+##Test case 2.1: Calculate without any credentials fails
+
+###Input:
+ * Test case 1.1. Show expected calculator form
+ * Click "Calculate" button without filling in any fields
+
+###Output:
+ * Message "Player rating should be positive number between 800 and 3000!
+Number of games should be positive number between 1 and 100!
+Average rating should be positive number between 800 and 3000! "
+ * Still shows rating change calculator form
+
+![test31](https://cloud.githubusercontent.com/assets/8629282/10778752/38c04c96-7d29-11e5-9d06-029bdce2dc8d.png)
+
 
