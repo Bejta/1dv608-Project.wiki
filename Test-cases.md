@@ -148,3 +148,20 @@ Test 1.8 different combinations | Expected Result  |
  * Shows the rating change calculator form with the already filled credentials filled in.
 
 ![test9](https://cloud.githubusercontent.com/assets/8629282/10778235/37e9333c-7d24-11e5-8299-d745be603e27.png)
+
+***
+##Test case 2.1, Show rating performance calculator form
+When user wants to calculate rating performance
+
+###Input:
+ * Test Case 1.0 Navigate to site.
+ * Press "Rating performance calculator"
+ 
+###Output:
+ * A form for calculation of rating performance is shown
+ * A link with text "Go to start page" is shown.
+
+![test21](https://cloud.githubusercontent.com/assets/8629282/10778312/0a6e2a88-7d25-11e5-8865-dc4e197ffd27.png)
+
+***
+
