@@ -250,7 +250,7 @@ Test 3.3 Different combinations | Expected Result  |
 |The Calculate button is clicked with lower player rating (for exactly 400 points) then average rating, with valid number of games | Message is shown with player expected score less then 50%, as his rating is lower then average rating of his opponents|
 |The Calculate button is clicked with lower player rating (for more than 400 points) then average rating, with valid number of games | Message is shown with player expected score exactly the same as in previous case, as rating higher respective lower than 400 points from average rating is adjusted to exactly 400 points higher respective lower|
 
-*Picture example
+* Picture example
 
 ![test33](https://cloud.githubusercontent.com/assets/8629282/10778927/c976d560-7d2a-11e5-8ad0-d25cd670701b.png)
 
